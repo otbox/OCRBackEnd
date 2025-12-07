@@ -36,6 +36,7 @@ API RESTful desenvolvida com NestJS para processamento de documentos com OCR e i
 ### OCR & IA
 - **[Tesseract.js](https://tesseract.projectnaptha.com/)** - Engine OCR (reconhecimento óptico de caracteres)
 - **[OpenAI API](https://platform.openai.com/)** - GPT-4o-mini para análise de documentos
+- **[Router API](https://openrouter.ai/)** - Escolha uma LLM para análise de documentos
 
 ### Geração de Documentos
 - **[PDFKit](https://pdfkit.org/)** - Geração de PDFs
@@ -204,8 +205,9 @@ ORACLE_ACCESS_KEY="sua-access-key"
 ORACLE_SECRET_KEY="sua-secret-key"
 
 # OpenAI
-GEMINI_API_KEY="sk-proj-sua-chave-aqui"
-GEMINI_MODEL="gemini-2.0-flash"
+OPENROUTER_API_KEY="sk-proj-sua-chave-aqui"
+OPENROUTER_MODEL="gemini-2.0-flash"
+
 
 # App
 PORT=3001
@@ -228,10 +230,10 @@ node -e "console.log(require('crypto').randomBytes(32).toString('hex'))"
 5. Crie **Customer Secret Key**
 6. Copie: **Namespace**, **Region**, **Access Key**, **Secret Key**
 
-### Obter Chave Gemini 
+### Obter OpenRouter
 
-1. Acesse a plataforma de API do gemini e siga os passos.
-2. Utilize o modelo gratuito gemini-2.0-flash
+1. Acesse a plataforma de API do OpenRouter e siga os passos.
+2. Utilize o modelo gratuito google/gemma-3-27b-it:free
 
 ---
 
